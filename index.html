@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Python Quiz - Topics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Select a Python Topic</h1>
+    <div class="module-list">
+      <div class="module" onclick="startQuiz('variables')">Variables</div>
+<div class="module" onclick="startQuiz('datatypes')">Data Types</div>
+<div class="module" onclick="startQuiz('loops')">Loops</div>
+<div class="module" onclick="startQuiz('functions')">Functions</div>
+<div class="module" onclick="startQuiz('conditions')">Conditions</div>
+<div class="module" onclick="startQuiz('lists')">Lists</div>
+<div class="module" onclick="startQuiz('tuples')">Tuples</div>
+<div class="module" onclick="startQuiz('sets')">Sets</div>
+<div class="module" onclick="startQuiz('dictionaries')">Dictionaries</div>
+<div class="module" onclick="startQuiz('oop')">OOP</div>
+<div class="module" onclick="startQuiz('file')">File Handling</div>
+<div class="module" onclick="startQuiz('exception')">Exception Handling</div>
+<div class="module" onclick="startQuiz('modules')">Modules & Packages</div>
+
+    </div>
+  </div>
+
+  <script>
+    function startQuiz(topic) {
+      localStorage.setItem("selectedTopic", topic);
+      window.location.href = "quiz.html";
+    }
+  </script>
+</body>
+</html>
